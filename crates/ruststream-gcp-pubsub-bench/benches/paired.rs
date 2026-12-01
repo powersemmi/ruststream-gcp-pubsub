@@ -7,11 +7,9 @@
     clippy::cast_precision_loss,
     clippy::cast_possible_truncation,
     clippy::cast_sign_loss,
-    // A run drives the service on the thread that blocks on it,
-    and the app's cold path carries no
+    // A run drives the service on the thread that blocks on it, and the app's cold path carries no
     // Send.
-    clippy::future_not_send,
-    clippy::significant_drop_tightening
+    clippy::future_not_send
 )]
 //! What this crate, and then the runtime on top of it, cost over the `google-cloud-pubsub` client.
 //!
