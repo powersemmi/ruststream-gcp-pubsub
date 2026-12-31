@@ -3,6 +3,9 @@
 //! Start it with `just brokers-up`, then:
 //! `PUBSUB_TEST_HOST=127.0.0.1:8085 cargo test --all-features -- --test-threads=1`.
 
+// The tests here publish through `Publisher::publish`, the trait method itself.
+#![allow(deprecated)]
+
 use std::pin::pin;
 use std::thread;
 use std::time::Duration;

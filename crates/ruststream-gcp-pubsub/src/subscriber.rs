@@ -122,6 +122,8 @@ impl Subscriber for PubSubSubscriber {
     type Message = PubSubMessage;
     type Error = PubSubError;
 
+    const DELIVERS_BATCHES: bool = true;
+
     fn stream(&mut self) -> impl Stream<Item = Result<PubSubMessage, PubSubError>> + Send + '_ {
         self.buffer.stream()
     }

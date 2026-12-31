@@ -16,7 +16,7 @@ authors = ["RustStream contributors"]
 ruststream-gcp-pubsub = { path = "crates/ruststream-gcp-pubsub" }
 
 # The client runs on tokio, so every build names the core's tokio runner.
-ruststream = { version = "0.8", default-features = false, features = ["tokio"] }
+ruststream = { version = "0.8.2", default-features = false, features = ["tokio"] }
 
 google-cloud-pubsub = "1.3"
 # The floor the client itself demands: google-cloud-pubsub 1.3 depends on auth 1.15, so a wider
