@@ -7,6 +7,8 @@
 //! back, and what the service refuses at publish time is refused here with the same error variant.
 //! What only the service does is covered against the emulator by `tests/integration_pubsub.rs`.
 
+// The tests here publish through `Publisher::publish`, the trait method itself.
+#![allow(deprecated)]
 #![cfg(feature = "testing")]
 
 use std::time::Duration;

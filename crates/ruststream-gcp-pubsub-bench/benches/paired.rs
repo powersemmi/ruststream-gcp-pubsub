@@ -438,6 +438,7 @@ where
 
 /// Feeds a run through this crate's publisher, which is what the adapter and the framework loops
 /// share: the runtime is the only thing between them.
+#[allow(deprecated)] // The fill through this crate publishes through `Publisher::publish`.
 async fn feed(publisher: &PubSubPublisher, topic: &str, scenario: Scenario, run: &Run) {
     let body = json_body(BODY_BYTES);
     let keys = ordering_keys(scenario);

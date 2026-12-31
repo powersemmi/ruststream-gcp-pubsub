@@ -3,6 +3,9 @@
 //! It travels rather than being copied, and content equality cannot say so - the bytes are equal
 //! either way. The payload is read off its address, on the in-process transport, which frames a
 //! publish with the conversion a publish to the service goes through.
+
+// The tests here publish through `Publisher::publish`, the trait method itself.
+#![allow(deprecated)]
 #![cfg(feature = "testing")]
 
 use std::time::Duration;
